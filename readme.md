@@ -5,7 +5,7 @@ This is part of my **Java Basics + OOP Phase 1** learning journey.
 
 ---
 
-## 🚀 Features
+##  Features
 - Create a new bank account
 - Deposit money
 - Withdraw money (with balance check)
