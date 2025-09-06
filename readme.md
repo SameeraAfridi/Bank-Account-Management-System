@@ -15,7 +15,7 @@ This is part of my **Java Basics + OOP Phase 1** learning journey.
 ---
 ![alt text](image.png)
 ## 📂 Project Structure
-BankSystem/
+BankSystem
 ├── BankSystem.java
 └── README.md
 
